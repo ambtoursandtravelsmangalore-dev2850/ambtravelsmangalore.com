@@ -6,7 +6,6 @@ https://ambtravelsmangalore.com/
 
 PHONE
 -----
-9108116117
 9108192019
 
 EMAIL
